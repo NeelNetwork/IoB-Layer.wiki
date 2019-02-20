@@ -1,4 +1,4 @@
-**IoB **is a Technology which operates as a Layer over wavesplatform and enables the so called Internet of Blockchains; Connecting all Digital Assets in a decentralized **nexus**.
+**IoB** is a Technology which operates as a Layer over wavesplatform and enables the so called Internet of Blockchains; Connecting all Digital Assets in a decentralized **nexus**.
 
 Blockchain Community has been facing a big issue ever since altcoins appeared; Like the computers before the 1970s blockchains were not capable of independently communicating and it required centralized services like Exchanges to do it.
 To solve this issue community member offered different solutions from atomic swaps to decentralized exchanges but neither of those were enough. 
